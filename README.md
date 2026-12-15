@@ -1,0 +1,56 @@
+
+<div align="center">
+
+# 👋 Hey, I'm itsmecimol!
+
+### 💻 Aspiring Developer | Tech Enthusiast
+
+*Learning, Building, and Exploring the World of Programming.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-itsmecimol-181717?style=for-the-badge&logo=github)](https://github.com/itsmecimol)
+
+</div>
+
+---
+
+## 🧑‍💻 About Me
+
+- 🌱 Currently learning programming and software development.
+- 💡 Interested in exploring new technologies.
+- 🚀 Building projects and improving my coding skills.
+- 🎯 My goal: Become a better developer every day.
+
+## ⚡ Tech Stack
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=itsmecimol&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itsmecimol&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Thanks for visiting my profile!
+
+**Keep Coding. Keep Growing. 🚀**
+
+</div>
