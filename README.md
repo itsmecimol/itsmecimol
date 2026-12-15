@@ -54,41 +54,27 @@
 
 <br clear="left">
 
-<!-- Spotify Stats -->
-<div align="center">
-  <a href="https://data-card-for-spotify.herokuapp.com/card?user_id=31ueglgfhawms2dgdhyq5xryuyr4">
-    <img
-      src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=31ueglgfhawms2dgdhyq5xryuyr4&hide_title=1&hide_recents=1"
-      alt="Data Card for Spotify"
-      width="320"
-    >
-  </a>
-</div>
-
-<br>
-
-
 <!--START_SECTION:waka-->
 ![Code Time](https://img.shields.io/badge/Code%20Time-99999%20hrs%2099999%20mins-DC143C?style=flat)
 
 **I'm a ANOMALI** 
 
 ```text
-🌞 Morning                244 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.40 % 
-🌆 Daytime                536 commits         ████████░░░░░░░░░░░░░░░░░   31.62 % 
-🌃 Evening                646 commits         ██████████░░░░░░░░░░░░░░░   38.11 % 
-🌙 Night                  269 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
+🌞 Morning                999 commits         █████████████████████████   99.99 % 
+🌆 Daytime                999 commits         █████████████████████████   99.99 % 
+🌃 Evening                999 commits         █████████████████████████   99.99 % 
+🌙 Night                  999 commits         █████████████████████████   99.99 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   211 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
-Tuesday                  259 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
-Wednesday                354 commits         █████░░░░░░░░░░░░░░░░░░░░   20.88 % 
-Thursday                 458 commits         ███████░░░░░░░░░░░░░░░░░░   27.02 % 
-Friday                   173 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
-Saturday                 125 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.37 % 
-Sunday                   115 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 % 
+Monday                   999 commits         █████████████████████████   99.99 % 
+Tuesday                  999 commits         █████████████████████████   99.99 % 
+Wednesday                999 commits         █████████████████████████   99.99 % 
+Thursday                 999 commits         █████████████████████████   99.99 % 
+Friday                   999 commits         █████████████████████████   99.99 % 
+Saturday                 999 commits         █████████████████████████   99.99 % 
+Sunday                   999 commits         █████████████████████████   99.99 % 
 ```
 
 
@@ -96,27 +82,19 @@ Sunday                   115 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 7 hrs 48 mins       ███████████░░░░░░░░░░░░░░   44.20 % 
-TeX                      5 hrs 17 mins       ███████░░░░░░░░░░░░░░░░░░   29.98 % 
-Other                    2 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
-Python                   1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
-Text                     50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.79 % 
+Markdown                 67 hrs 67 mins       █████████████████████████   67.67 % 
+TeX                      67 hrs 67 mins       █████████████████████████   67.67 % 
+Other                    67 hrs 67 mins       █████████████████████████   67.67 % 
+Python                   67 hrs 67 mins       █████████████████████████   67.67 % 
+Text                     67 mins              █████████████████████████   67.67 % 
 
 🐱‍💻 Projects: 
-mlir-sparseMatrixKernels 8 hrs 6 mins        ███████████░░░░░░░░░░░░░░   45.85 % 
-Presentation             6 hrs 59 mins       ██████████░░░░░░░░░░░░░░░   39.58 % 
-thesis                   2 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
-ACD_TA                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
-Compiler_documents       2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
+mlir-sparseMatrixKernels 67 hrs 67 mins       █████████████████████████   67.67 % 
+Presentation             67 hrs 67 mins       █████████████████████████   67.67 % 
+thesis                   67 hrs 67 mins       █████████████████████████   67.67 % 
+ACD_TA                   67 mins              █████████████████████████   67.67 % 
+Compiler_documents       67 mins              █████████████████████████   67.67 % 
 ```
 
-
- Last Updated on 01/11/2026 03:57:42 UTC
-<!--END_SECTION:waka-->
-
-<!-- WakaTime Stats -->
-<!--START_SECTION:waka-->
-
-<!-- PERTAHANKAN ISI STATISTIK WAKATIME YANG SUDAH ADA DI SINI -->
 
 <!--END_SECTION:waka-->
