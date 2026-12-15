@@ -8,22 +8,24 @@
 
 <br>
 
-<!-- About Me -->
-<p>
-  <img align="left" src="assets/reze1.gif" width="300" alt="Cimol Profile">
 
-  ```text
-  itsmecimol@github
-  -------------------------
-  🎓 S1 Software Engineering @ Telkom University, Bandung
-  💻 Aspiring Front-End Developer
-  🌱 Learning, building, and improving every day
-  ⚡ React (JSX) | Java | Laravel
-  🏋️ Gym addict – stronger every day
-  🚴‍♂️ Cycling & jogging enthusiast
-  🎧 Music is part of my daily life ♡
-  ```
-</p>
+<!-- About Me -->
+<img align="left" src="./assets/reze1.gif" width="300" alt="Reze GIF">
+
+<pre>
+itsmecimol@github
+-------------------------
+🎓 S1 Software Engineering @ Telkom University, Bandung
+💻 Aspiring Front-End Developer
+🌱 Learning, building, and improving every day
+⚡ React (JSX) | Java | Laravel
+🏋️ Gym addict – stronger every day
+🚴‍♂️ Cycling & jogging enthusiast
+🎧 Music is part of my daily life ♡
+</pre>
+
+<br clear="left">
+
 
 <br clear="left">
 
