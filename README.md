@@ -9,19 +9,18 @@
 <br>
 
 <!-- About Me -->
-<div>
-  <img align="left" src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/reze1.gif" width="300" height="300" alt="Cimol Profile">
-  <br><br>
-  <b>itsmecimol@github</b><br>
-  -------------------------<br>
-  🎓 S1 Software Engineering @ Telkom University, Bandung<br>
-  💻 Aspiring Front-End Developer<br>
-  🌱 Learning, building, and improving every day<br>
-  ⚡ React (JSX) | Java | Laravel<br>
-  🏋️ Gym addict – stronger every day<br>
-  🚴‍♂️ Cycling &amp; jogging enthusiast<br>
-  🎧 Music is part of my daily life ♡
-</div>
+<img align="left" src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/reze1.gif" width="300" height="300" alt="Cimol Profile">
+
+<br><br><br>
+&emsp;&emsp;&emsp;<b>itsmecimol@github</b><br>
+&emsp;&emsp;&emsp;-------------------------<br>
+&emsp;&emsp;&emsp;🎓 S1 Software Engineering @ Telkom University, Bandung<br>
+&emsp;&emsp;&emsp;💻 Aspiring Front-End Developer<br>
+&emsp;&emsp;&emsp;🌱 Learning, building, and improving every day<br>
+&emsp;&emsp;&emsp;⚡ React (JSX) | Java | Laravel<br>
+&emsp;&emsp;&emsp;🏋️ Gym addict – stronger every day<br>
+&emsp;&emsp;&emsp;🚴‍♂️ Cycling &amp; jogging enthusiast<br>
+&emsp;&emsp;&emsp;🎧 Music is part of my daily life ♡
 
 <br clear="left">
 <br>
@@ -29,19 +28,22 @@
 <!-- Contact Me -->
 <h2 align="center">🇨‌🇴‌🇳‌🇹‌🇦‌🇨‌🇹‌ 🇲‌🇪‌</h2>
 
-<div>
-  <img align="left" src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/contact.jpeg" width="300" height="300" alt="Contact Image">
-  <br><br>
-  𝙳𝚘𝚗'𝚝 𝚋𝚎 𝚜𝚑𝚢, 𝚍𝚛𝚘𝚙 𝚖𝚎 𝚊 𝚖𝚎𝚜𝚜𝚊𝚐𝚎! ♡<br>
-  𝙸'𝚖 𝚊𝚕𝚠𝚊𝚢𝚜 𝚞𝚙 𝚏𝚘𝚛 𝚊 𝚕𝚒𝚝𝚝𝚕𝚎 𝚌𝚘𝚍𝚒𝚗𝚐 𝚌𝚑𝚊𝚝.<br><br>
-  🔻　🔻<br><br>
-  <a href="mailto:itsmecimolbojot@gmail.com"><img src="https://img.shields.io/badge/itsmecimolbojot-white?style=for-the-badge&logo=gmail&logoColor=%23EA4335&logoSize=auto&labelColor=f9e0ea" alt="Email Badge"></a>
-  <a href="https://instagram.com/itsmecimolbojot"><img src="https://img.shields.io/badge/itsmecimolbojot-white?style=for-the-badge&logo=instagram&logoColor=%23FF0069&logoSize=auto&labelColor=f9e0ea" alt="Instagram Badge"></a>
-  <a href="https://discord.com"><img src="https://img.shields.io/badge/cimol%20sakti-white?style=for-the-badge&logo=discord&logoColor=5865F2&logoSize=auto&labelColor=f9e0ea" alt="Discord Badge"></a>
-</div>
+<img align="left" src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/contact.jpeg" width="300" height="300" alt="Contact Image">
+
+<br><br><br><br>
+&emsp;&emsp;&emsp;𝙳𝚘𝚗'𝚝 𝚋𝚎 𝚜𝚑𝚢, 𝚍𝚛𝚘𝚙 𝚖𝚎 𝚊 𝚖𝚎𝚜𝚜𝚊𝚐𝚎! ♡<br>
+&emsp;&emsp;&emsp;𝙸'𝚖 𝚊𝚕𝚠𝚊𝚢𝚜 𝚞𝚙 𝚏𝚘𝚛 𝚊 𝚕𝚒𝚝𝚝𝚕𝚎 𝚌𝚘𝚍𝚒𝚗𝚐 𝚌𝚑𝚊𝚝.<br><br>
+&emsp;&emsp;&emsp;🔻&emsp;🔻<br><br>
+&emsp;&emsp;&emsp;<a href="mailto:itsmecimolbojot@gmail.com"><img src="https://img.shields.io/badge/itsmecimolbojot-white?style=for-the-badge&logo=gmail&logoColor=%23EA4335&logoSize=auto&labelColor=f9e0ea" alt="Email Badge"></a>
+<a href="https://instagram.com/itsmecimolbojot"><img src="https://img.shields.io/badge/itsmecimolbojot-white?style=for-the-badge&logo=instagram&logoColor=%23FF0069&logoSize=auto&labelColor=f9e0ea" alt="Instagram Badge"></a>
+<a href="https://discord.com"><img src="https://img.shields.io/badge/cimol%20sakti-white?style=for-the-badge&logo=discord&logoColor=5865F2&logoSize=auto&labelColor=f9e0ea" alt="Discord Badge"></a>
 
 <br clear="left">
 <br>
+
+<!--START_SECTION:waka-->
+(bagian waka kamu tetap seperti semula, jangan diubah)
+<!--END_SECTION:waka-->
 <!--START_SECTION:waka-->  
 
 ![Code Time](https://img.shields.io/badge/Code%20Time-99999%20hrs%2099999%20mins-DC143C?style=flat)
