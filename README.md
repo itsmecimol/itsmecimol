@@ -47,7 +47,7 @@ itsmecimol@github
       <br>
       𝙸'𝚖 𝚊𝚕𝚠𝚊𝚢𝚜 𝚞𝚙 𝚏𝚘𝚛 𝚊 𝚕𝚒𝚝𝚝𝚕𝚎 𝚌𝚘𝚍𝚒𝚗𝚐 𝚌𝚑𝚊𝚝.
       <br><br>
-      🔻　🔻
+      <br>
       <br><br>
       <a href="mailto:itsmecimolbojot@gmail.com" target="_blank">
         <img src="https://img.shields.io/badge/itsmecimolbojot-white?style=for-the-badge&logo=gmail&logoColor=%23EA4335&logoSize=auto&labelColor=f9e0ea" alt="Email Badge">
@@ -65,7 +65,7 @@ itsmecimol@github
 <br>
 <!--START_SECTION:waka-->  
 
-![Code Time](https://img.shields.io/badge/Code%20Time-99999%20hrs%2099999%20mins-DC143C?style=flat)
+![Code Time](https://img.shields.io/badge/Code%20Time-99999%20hrs%2099999%20mins-efadc9?style=flat)
 
 
 **I'm a ANOMALI** 
