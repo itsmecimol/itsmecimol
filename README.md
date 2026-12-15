@@ -10,7 +10,7 @@
 
 <!-- About Me -->
 <p>
-  <img align="left" src="assets/profile1.jpeg" width="300" alt="Cimol Profile">
+  <img align="left" src="assets/reze1.gif" width="300" alt="Cimol Profile">
 
   ```text
   itsmecimol@github
@@ -34,6 +34,9 @@
   <img align="left" src="assets/contact.jpeg" width="300" alt="Contact Image">
   <br>
   <p align="center">
+    <br>
+    <br>
+    <br>
     𝙳𝚘𝚗'𝚝 𝚋𝚎 𝚜𝚑𝚢, 𝚍𝚛𝚘𝚙 𝚖𝚎 𝚊 𝚖𝚎𝚜𝚜𝚊𝚐𝚎! ♡
     <br>
     𝙸'𝚖 𝚊𝚕𝚠𝚊𝚢𝚜 𝚞𝚙 𝚏𝚘𝚛 𝚊 𝚕𝚒𝚝𝚝𝚕𝚎 𝚌𝚘𝚍𝚒𝚗𝚐 𝚌𝚑𝚊𝚝.
