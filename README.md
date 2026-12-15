@@ -1,20 +1,20 @@
 
 <div align="center">
 
-# 👋 Hey, I'm itsmecimol!
+# Halo Dunia, Aku Cimol
 
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img
-      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=70E1B5&center=true&vCenter=true&width=650&height=60&lines=Aspiring+Developer;Learning+JavaScript+and+Java;Building+My+First+Projects;Always+Learning+Something+New"
+      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=70E1B5&center=true&vCenter=true&width=650&height=60&lines=Akumah+Pemula;Ajarin+Pus+Sepuh;"
       alt="Typing SVG"
     />
   </a>
 </p>
 
-### 💻 Aspiring Developer | Tech Enthusiast
+### 💻 Vibe coder
 
-*Learning, Building, and Exploring the World of Programming.*
+*No perfection just progress.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-itsmecimol-181717?style=for-the-badge&logo=github)](https://github.com/itsmecimol)
 
