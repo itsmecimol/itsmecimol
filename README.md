@@ -9,12 +9,12 @@
 <br>
 
 <!-- About Me -->
-<table align="center">
+<table align="center" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="middle" width="320">
-      <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/reze1.gif" width="300" alt="Cimol Profile">
+    <td align="center" valign="middle" width="320" border="0">
+      <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/reze1.gif" width="300" height="300" alt="Cimol Profile">
     </td>
-    <td valign="middle">
+    <td align="left" valign="middle" width="480">
 <pre>
 itsmecimol@github
 -------------------------
@@ -35,12 +35,12 @@ itsmecimol@github
 <!-- Contact Me -->
 <h2 align="center">🇨‌🇴‌🇳‌🇹‌🇦‌🇨‌🇹‌ 🇲‌🇪‌</h2>
 
-<table align="center">
+<table align="center" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="middle" width="320">
-      <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/contact.jpeg" width="300" alt="Contact Image">
+    <td align="center" valign="middle" width="320" border="0">
+      <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/contact.jpeg" width="300" height="300" alt="Contact Image">
     </td>
-    <td align="center" valign="middle">
+    <td align="center" valign="middle" width="480">
       𝙳𝚘𝚗'𝚝 𝚋𝚎 𝚜𝚑𝚢, 𝚍𝚛𝚘𝚙 𝚖𝚎 𝚊 𝚖𝚎𝚜𝚜𝚊𝚐𝚎! ♡
       <br>
       𝙸'𝚖 𝚊𝚕𝚠𝚊𝚢𝚜 𝚞𝚙 𝚏𝚘𝚛 𝚊 𝚕𝚒𝚝𝚝𝚕𝚎 𝚌𝚘𝚍𝚒𝚗𝚐 𝚌𝚑𝚊𝚝.
