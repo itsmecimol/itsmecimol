@@ -78,14 +78,6 @@ Compiler_documents       67 mins              ███████████�
 
 <!--END_SECTION:waka-->
 
-<br>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/output/pacman-contribution-graph-dark.svg" alt="Pacman">
-</div>
-
-<br>
-
 <!-- Contact Me -->
 <div align="center">
   <h3>🇨‌🇴‌🇳‌🇹‌🇦‌🇨‌🇹‌ 🇲‌🇪‌</h3>
@@ -114,3 +106,9 @@ Compiler_documents       67 mins              ███████████�
     </td>
   </tr>
 </table>
+
+<br>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/output/pacman-contribution-graph-dark.svg" alt="Pacman">
+</div>
