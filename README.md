@@ -1,81 +1,117 @@
-<div align="center">
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cutive+Mono&pause=1000&color=DC143C&center=true&vCenter=true&width=450&lines=Halo+Dunia+Aku+Cimol;Aku+Pemula;Ajarin+dong+Puh+Sepuh..;Aku+Vibe+coding)](https://git.io/typing-svg)
 
-# Halo Dunia, Aku Cimol
+<!---
+Show profile views
+-->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=itsmecimol&color=DC143C&style=for-the-badge">
+</p> <br>
+
+<p>
+<img align="left" src="assets/profile1.jpeg" width="300" /> 
+
+```
+itsmecimol@github
+-------------------------
+🎓 S1 Software Engineering @ Telkom University, Bandung
+💻 Aspiring Front-End Developer
+🌱 Learning, building, and improving every day
+⚡ React (JSX) | Java | Laravel
+🏋️ Gym addict – stronger every day
+🚴‍♂️ Cycling & jogging enthusiast
+🎧 Music is part of my daily life ♡
+```
+</p>
+
+<h2 align="center"> 🇨‌🇴‌🇳‌🇹‌🇦‌🇨‌🇹‌ 🇲‌🇪‌ </h2>
+<div align="center">
+  <img src="assets/contact.jpeg" 
+    align="left" 
+    width = 300px 
+    height = auto>
+</div>
+<br>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=70E1B5&center=true&vCenter=true&width=650&height=60&lines=Akumah+Pemula;Ajarin+dong+Puh+Sepuh;"
-      alt="Typing SVG"
-    />
+  𝙳𝚘𝚗'𝚝 𝚋𝚎 𝚜𝚑𝚢, 𝚍𝚛𝚘𝚙 𝚖𝚎 𝚊 𝚖𝚎𝚜𝚜𝚊𝚐𝚎! ♡
+  𝙸'𝚖 𝚊𝚕𝚠𝚊𝚢𝚜 𝚞𝚙 𝚏𝚘𝚛 𝚊 𝚕𝚒𝚝𝚝𝚕𝚎 𝚌𝚘𝚍𝚒𝚗𝚐 𝚌𝚑𝚊𝚝.
+  <br>
+  <br>
+  🔻      🔻
+  <br>
+</p>
+
+<p align="center">
+<a href="mailto:itsmecimolbojot@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/itsmecimolbojot-white?style=for-the-badge&logo=gmail&logoColor=%23EA4335&logoSize=auto&labelColor=f9e0ea" alt="Email Badge"/>
+</a>
+<a href="https://instagram.com/itsmecimolbojot" target="_blank">
+  <img src="https://img.shields.io/badge/itsmecimolbojot-white?style=for-the-badge&logo=instagram&logoColor=%23FF0069&logoSize=auto&labelColor=f9e0ea" alt="Instagram Badge"/>
+</a>
+<a href="https://discord.com" target="_blank">
+  <img src="https://img.shields.io/badge/cimol%20sakti-white?style=for-the-badge&logo=discord&logoColor=5865F2&logoSize=auto&labelColor=f9e0ea" alt="Discord Badge"/>
+</a>
+<a href="https://mastodon.social/@pipibear" target="_blank">
+  <img src="https://img.shields.io/badge/MASTODON-white?style=for-the-badge&logo=mastodon&logoColor=%236364FF&logoSize=auto&labelColor=f9e0ea" alt="Mastodon Badge"/>
+</a>
+</p>
+</div>
+<br>
+
+<!---
+Show spotify stats
+-->
+<div align="center">
+  <a href="https://data-card-for-spotify.herokuapp.com/card?user_id=31ueglgfhawms2dgdhyq5xryuyr4">
+    <img 
+      src="https://herokuapp.com" 
+      alt="Data Card for Spotify"
+      width="320"
+    >
   </a>
-</p>
-
-### 💻 Vibe coder
-
-*No perfection just progress.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-itsmecimol-181717?style=for-the-badge&logo=github)](https://github.com/itsmecimol)
-
 </div>
 
----
 
-## About Me
+<!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-99999%20hrs%2099999%20mins-blue?style=flat)
 
-- 🌱 Currently learning programming and software development.
-- 💡 Interested in exploring new technologies.
-- 🚀 Building projects and improving my coding skills.
-- 🎯 My goal: Become a better developer every day.
+**I'm a Night 🦉** 
 
-## Tech Stack
+```text
+🌞 Morning                244 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.40 % 
+🌆 Daytime                536 commits         ████████░░░░░░░░░░░░░░░░░   31.62 % 
+🌃 Evening                646 commits         ██████████░░░░░░░░░░░░░░░   38.11 % 
+🌙 Night                  269 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
+```
+📅 **I'm Most Productive on Thursday** 
 
-<div align="center">
+```text
+Monday                   211 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
+Tuesday                  259 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
+Wednesday                354 commits         █████░░░░░░░░░░░░░░░░░░░░   20.88 % 
+Thursday                 458 commits         ███████░░░░░░░░░░░░░░░░░░   27.02 % 
+Friday                   173 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
+Saturday                 125 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.37 % 
+Sunday                   115 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 % 
+```
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-</div>
+📊 **This Week I Spent My Time On** 
 
----
+```text
+💬 Programming Languages: 
+Markdown                 7 hrs 48 mins       ███████████░░░░░░░░░░░░░░   44.20 % 
+TeX                      5 hrs 17 mins       ███████░░░░░░░░░░░░░░░░░░   29.98 % 
+Other                    2 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
+Python                   1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
+Text                     50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.79 % 
 
-## 📊 GitHub Statistics
+🐱‍💻 Projects: 
+mlir-sparseMatrixKernels 8 hrs 6 mins        ███████████░░░░░░░░░░░░░░   45.85 % 
+Presentation             6 hrs 59 mins       ██████████░░░░░░░░░░░░░░░   39.58 % 
+thesis                   2 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
+ACD_TA                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
+Compiler_documents       2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
+```
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=itsmecimol&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itsmecimol&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-### My bini gweh
-<p align="center">
-  <img
-    src="./personalBannerGithub.jpeg"
-    width="100%"
-    alt="Ada Wong - Cimol GitHub Banner"
-  />
-</p>
-
-<div align="center">
-
----
-
-## Pac-Man Contribution Graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man Contribution Graph"/>
-</p>
-
-**Keep Coding. Keep Growing. 🚀**
-
-</div>
+<!--END_SECTION:waka-->
