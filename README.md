@@ -1,7 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cutive+Mono&pause=1000&color=efadc9&center=true&vCenter=true&width=450&lines=Halo+Dunia+Aku+Cimol;Aku+Pemula;Ajarin+dong+Puh+Sepuh..;Aku+Vibe+coding)](https://git.io/typing-svg)
-
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cutive+Mono&size=32&pause=1000&color=efadc9&center=true&vCenter=true&width=700&height=60&lines=Halo+Dunia+Aku+Cimol;Aku+Pemula;Ajarin+dong+Puh+Sepuh..;Aku+Vibe+coding)](https://git.io/typing-svg)
 <img src="https://komarev.com/ghpvc/?username=itsmecimol&color=efadc9&style=for-the-badge" alt="Profile Views">
 
 </div>
@@ -43,11 +42,10 @@ itsmecimol@github
       <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/reze2.gif" width="300" height="300" alt="Contact Image">
     </td>
     <td align="center" valign="middle" width="480">
-      𝙳𝚘𝚗'𝚝 𝚋𝚎 𝚜𝚑𝚢, 𝚍𝚛𝚘𝚙 𝚖𝚎 𝚊 𝚖𝚎𝚜𝚜𝚊𝚐𝚎! ♡
+      𝙳𝚘𝚗'𝚝 𝚋𝚎 𝚜𝚑𝚢, 𝚍𝚛𝚘𝚙 𝚖𝚎 𝚊 𝚖𝚎𝚜𝚜𝚊𝚐𝚎! 
       <br>
       𝙸'𝚖 𝚊𝚕𝚠𝚊𝚢𝚜 𝚞𝚙 𝚏𝚘𝚛 𝚊 𝚕𝚒𝚝𝚝𝚕𝚎 𝚌𝚘𝚍𝚒𝚗𝚐 𝚌𝚑𝚊𝚝.
       <br><br>
-      <br>
       <br><br>
       <a href="mailto:itsmecimolbojot@gmail.com" target="_blank">
         <img src="https://img.shields.io/badge/itsmecimolbojot-white?style=for-the-badge&logo=gmail&logoColor=%23EA4335&logoSize=auto&labelColor=f9e0ea" alt="Email Badge">
