@@ -1,12 +1,3 @@
-
-<p align="center">
-  <img
-    src="./personalBannerGithub.jpeg"
-    width="100%"
-    alt="Ada Wong - Cimol GitHub Banner"
-  />
-</p>
-
 <div align="center">
 
 # Halo Dunia, Aku Cimol
@@ -30,14 +21,14 @@
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
 - 🌱 Currently learning programming and software development.
 - 💡 Interested in exploring new technologies.
 - 🚀 Building projects and improving my coding skills.
 - 🎯 My goal: Become a better developer every day.
 
-## ⚡ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -66,11 +57,20 @@
 
 <div align="center">
 
-### ✨ Thanks for visiting my profile!
+### My bini gweh
+<p align="center">
+  <img
+    src="./personalBannerGithub.jpeg"
+    width="100%"
+    alt="Ada Wong - Cimol GitHub Banner"
+  />
+</p>
+
+<div align="center">
 
 ---
 
-## 👾 Pac-Man Contribution Graph
+## Pac-Man Contribution Graph
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man Contribution Graph"/>
