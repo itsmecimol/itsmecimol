@@ -51,6 +51,14 @@
 
 ### ✨ Thanks for visiting my profile!
 
+---
+
+## 👾 Pac-Man Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man Contribution Graph"/>
+</p>
+
 **Keep Coding. Keep Growing. 🚀**
 
 </div>
