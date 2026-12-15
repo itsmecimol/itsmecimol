@@ -1,4 +1,12 @@
 
+<p align="center">
+  <img
+    src="./personalBannerGithub.jpeg"
+    width="100%"
+    alt="Ada Wong - Cimol GitHub Banner"
+  />
+</p>
+
 <div align="center">
 
 # Halo Dunia, Aku Cimol
