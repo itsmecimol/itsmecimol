@@ -1,17 +1,20 @@
+<div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Cutive+Mono&pause=1000&color=DC143C&center=true&vCenter=true&width=450&lines=Halo+Dunia+Aku+Cimol;Aku+Pemula;Ajarin+dong+Puh+Sepuh..;Aku+Vibe+coding)](https://git.io/typing-svg)
 
-<!-- Show profile views -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=itsmecimol&color=DC143C&style=for-the-badge">
-</p>
+<img src="https://komarev.com/ghpvc/?username=itsmecimol&color=DC143C&style=for-the-badge" alt="Profile Views">
+
+</div>
 
 <br>
 
-
 <!-- About Me -->
-<img align="left" src="./assets/reze1.gif" width="300" alt="Reze GIF">
-
+<table align="center">
+  <tr>
+    <td align="center" valign="middle" width="320">
+      <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/reze1.gif" width="300" alt="Cimol Profile">
+    </td>
+    <td valign="middle">
 <pre>
 itsmecimol@github
 -------------------------
@@ -23,44 +26,41 @@ itsmecimol@github
 🚴‍♂️ Cycling & jogging enthusiast
 🎧 Music is part of my daily life ♡
 </pre>
+    </td>
+  </tr>
+</table>
 
-<br clear="left">
-
-
-<br clear="left">
-
-<!-- Contact Me -->
-<h2 align="center"> 🇨‌🇴‌🇳‌🇹‌🇦‌🇨‌🇹‌ 🇲‌🇪‌ </h2>
-
-<p>
-  <img align="left" src="assets/contact.jpeg" width="300" alt="Contact Image">
-  <br>
-  <p align="center">
-    <br>
-    <br>
-    <br>
-    𝙳𝚘𝚗'𝚝 𝚋𝚎 𝚜𝚑𝚢, 𝚍𝚛𝚘𝚙 𝚖𝚎 𝚊 𝚖𝚎𝚜𝚜𝚊𝚐𝚎! ♡
-    <br>
-    𝙸'𝚖 𝚊𝚕𝚠𝚊𝚢𝚜 𝚞𝚙 𝚏𝚘𝚛 𝚊 𝚕𝚒𝚝𝚝𝚕𝚎 𝚌𝚘𝚍𝚒𝚗𝚐 𝚌𝚑𝚊𝚝.
-    <br><br>
-    🔻　🔻
-    <br>
-    <br>
-    <a href="mailto:itsmecimolbojot@gmail.com" target="_blank">
-      <img src="https://img.shields.io/badge/itsmecimolbojot-white?style=for-the-badge&logo=gmail&logoColor=%23EA4335&logoSize=auto&labelColor=f9e0ea" alt="Email Badge">
-    </a>
-    <a href="https://instagram.com/itsmecimolbojot" target="_blank">
-      <img src="https://img.shields.io/badge/itsmecimolbojot-white?style=for-the-badge&logo=instagram&logoColor=%23FF0069&logoSize=auto&labelColor=f9e0ea" alt="Instagram Badge">
-    </a>
-    <a href="https://discord.com" target="_blank">
-      <img src="https://img.shields.io/badge/cimol%20sakti-white?style=for-the-badge&logo=discord&logoColor=5865F2&logoSize=auto&labelColor=f9e0ea" alt="Discord Badge">
-    </a>
-  </p>
-</p>
-
-<br clear="left">
 <br>
 
+<!-- Contact Me -->
+<h2 align="center">🇨‌🇴‌🇳‌🇹‌🇦‌🇨‌🇹‌ 🇲‌🇪‌</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" valign="middle" width="320">
+      <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/contact.jpeg" width="300" alt="Contact Image">
+    </td>
+    <td align="center" valign="middle">
+      𝙳𝚘𝚗'𝚝 𝚋𝚎 𝚜𝚑𝚢, 𝚍𝚛𝚘𝚙 𝚖𝚎 𝚊 𝚖𝚎𝚜𝚜𝚊𝚐𝚎! ♡
+      <br>
+      𝙸'𝚖 𝚊𝚕𝚠𝚊𝚢𝚜 𝚞𝚙 𝚏𝚘𝚛 𝚊 𝚕𝚒𝚝𝚝𝚕𝚎 𝚌𝚘𝚍𝚒𝚗𝚐 𝚌𝚑𝚊𝚝.
+      <br><br>
+      🔻　🔻
+      <br><br>
+      <a href="mailto:itsmecimolbojot@gmail.com" target="_blank">
+        <img src="https://img.shields.io/badge/itsmecimolbojot-white?style=for-the-badge&logo=gmail&logoColor=%23EA4335&logoSize=auto&labelColor=f9e0ea" alt="Email Badge">
+      </a>
+      <a href="https://instagram.com/itsmecimolbojot" target="_blank">
+        <img src="https://img.shields.io/badge/itsmecimolbojot-white?style=for-the-badge&logo=instagram&logoColor=%23FF0069&logoSize=auto&labelColor=f9e0ea" alt="Instagram Badge">
+      </a>
+      <a href="https://discord.com" target="_blank">
+        <img src="https://img.shields.io/badge/cimol%20sakti-white?style=for-the-badge&logo=discord&logoColor=5865F2&logoSize=auto&labelColor=f9e0ea" alt="Discord Badge">
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br>
 <!--START_SECTION:waka-->  
 
 ![Code Time](https://img.shields.io/badge/Code%20Time-99999%20hrs%2099999%20mins-DC143C?style=flat)
