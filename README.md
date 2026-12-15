@@ -55,7 +55,7 @@
 
 <br clear="left">
 
-<!--START_SECTION:waka-->'
+<!--START_SECTION:waka-->
 <br>
 ![Code Time](https://img.shields.io/badge/Code%20Time-99999%20hrs%2099999%20mins-DC143C?style=flat)
 
