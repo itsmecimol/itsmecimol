@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cutive+Mono&size=32&pause=1000&color=efadc9&center=true&vCenter=true&width=700&height=60&lines=Halo+Dunia+Aku+Cimol;Aku+Pemula;Ajarin+dong+Puh+Sepuh..;Aku+Vibe+coding)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cutive+Mono&size=32&pause=1000&color=efadc9&center=true&vCenter=true&width=700&height=60&lines=Halo+Dunia+Aku+Cimol;Aku+mah+cuman+Pemula..;Ajarin+dong+Puh+Sepuh..;Aku+mah+cuman+Vibe+coder..)](https://git.io/typing-svg)
 
 <img src="https://komarev.com/ghpvc/?username=itsmecimol&color=efadc9&style=for-the-badge" alt="Profile Views">
 
