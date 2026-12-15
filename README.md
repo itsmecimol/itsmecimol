@@ -1,8 +1,8 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cutive+Mono&pause=1000&color=DC143C&center=true&vCenter=true&width=450&lines=Halo+Dunia+Aku+Cimol;Aku+Pemula;Ajarin+dong+Puh+Sepuh..;Aku+Vibe+coding)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cutive+Mono&pause=1000&color=efadc9&center=true&vCenter=true&width=450&lines=Halo+Dunia+Aku+Cimol;Aku+Pemula;Ajarin+dong+Puh+Sepuh..;Aku+Vibe+coding)](https://git.io/typing-svg)
 
-<img src="https://komarev.com/ghpvc/?username=itsmecimol&color=DC143C&style=for-the-badge" alt="Profile Views">
+<img src="https://komarev.com/ghpvc/?username=itsmecimol&color=efadc9&style=for-the-badge" alt="Profile Views">
 
 </div>
 
@@ -40,7 +40,7 @@ itsmecimol@github
 <table align="center" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="middle" width="320" border="0">
-      <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/contact.jpeg" width="300" height="300" alt="Contact Image">
+      <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/reze2.gif" width="300" height="300" alt="Contact Image">
     </td>
     <td align="center" valign="middle" width="480">
       𝙳𝚘𝚗'𝚝 𝚋𝚎 𝚜𝚑𝚢, 𝚍𝚛𝚘𝚙 𝚖𝚎 𝚊 𝚖𝚎𝚜𝚜𝚊𝚐𝚎! ♡
