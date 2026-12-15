@@ -12,7 +12,7 @@
 <table align="center" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="middle" width="320" border="0">
-      <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/reze1.gif" width="300" height="300" alt="Cimol Profile">
+      <img src="https://raw.githubusercontent.com/itsmecimol/itsmecimol/main/assets/reze2.gif" width="300" height="300" alt="Cimol Profile">
     </td>
     <td align="left" valign="middle" width="480">
 <pre>
