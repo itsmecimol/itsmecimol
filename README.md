@@ -32,14 +32,15 @@
 
 <p>
   <img align="left" src="assets/contact.jpeg" width="300" alt="Contact Image">
-
+  <br>
   <p align="center">
     𝙳𝚘𝚗'𝚝 𝚋𝚎 𝚜𝚑𝚢, 𝚍𝚛𝚘𝚙 𝚖𝚎 𝚊 𝚖𝚎𝚜𝚜𝚊𝚐𝚎! ♡
     <br>
     𝙸'𝚖 𝚊𝚕𝚠𝚊𝚢𝚜 𝚞𝚙 𝚏𝚘𝚛 𝚊 𝚕𝚒𝚝𝚝𝚕𝚎 𝚌𝚘𝚍𝚒𝚗𝚐 𝚌𝚑𝚊𝚝.
     <br><br>
     🔻　🔻
-    <br><br>
+    <br>
+    <br>
     <a href="mailto:itsmecimolbojot@gmail.com" target="_blank">
       <img src="https://img.shields.io/badge/itsmecimolbojot-white?style=for-the-badge&logo=gmail&logoColor=%23EA4335&logoSize=auto&labelColor=f9e0ea" alt="Email Badge">
     </a>
@@ -54,7 +55,8 @@
 
 <br clear="left">
 
-<!--START_SECTION:waka-->
+<!--START_SECTION:waka-->'
+<br>
 ![Code Time](https://img.shields.io/badge/Code%20Time-99999%20hrs%2099999%20mins-DC143C?style=flat)
 
 **I'm a ANOMALI** 
