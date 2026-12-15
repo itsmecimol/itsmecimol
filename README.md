@@ -33,7 +33,9 @@ itsmecimol@github
 <br>
 
 <!-- Contact Me -->
-<h2 align="center">🇨‌🇴‌🇳‌🇹‌🇦‌🇨‌🇹‌ 🇲‌🇪‌</h2>
+<div align="center">
+  <h3>🇨‌🇴‌🇳‌🇹‌🇦‌🇨‌🇹‌ 🇲‌🇪‌</h3>
+</div>
 
 <table align="center" border="0" cellspacing="0" cellpadding="0">
   <tr>
